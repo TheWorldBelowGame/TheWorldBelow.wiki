@@ -6,4 +6,4 @@ For now, you can watch/star us on Github in order to keep up with our progress. 
 
 Thank you for your interest! We hope to have an amazing game for you to enjoy Soon(tm).
 
-- @cariehl
+\- @cariehl
