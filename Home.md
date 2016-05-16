@@ -4,6 +4,6 @@ For now, this is just an empty space. However, in the future it will contain all
 
 For now, you can watch/star us on Github in order to keep up with our progress. Social media platforms will be introduced later in the development process.
 
-Thank you for your interest! We hope to have an amazing game for you to enjoy Soon(tm).
+Thank you for your interest! We hope to have an amazing game for you to enjoy Soon&trade;.
 
 \- @cariehl
